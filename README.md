@@ -48,11 +48,13 @@ Small command-line exercises that helped me practise programming logic and input
 - [Menu Calculator](https://github.com/Efezinocode/Menucaculator-code)
 - [Expression Calculator](https://github.com/Efezinocode/Expression-calculator-)
 
-## Technologies
+## Skills & Tools
 
-**Working with:** Python, JavaScript, TypeScript, HTML, CSS, Git, GitHub, Supabase, and Vercel.
+**Programming foundations I'm practising:** HTML, CSS, JavaScript basics, and Python fundamentals.
 
-**Learning and improving:** software engineering fundamentals, testing, debugging, backend development, and AI-powered application development.
+**Tools I've used in projects:** Git and GitHub, Supabase, Vercel, and AI API integrations.
+
+**Currently learning:** command-line and PowerShell basics, stronger JavaScript fundamentals, databases, APIs, and core software engineering concepts.
 
 ## Find Me Online
 
