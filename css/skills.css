@@ -40,3 +40,21 @@
 .learning-note strong {
   color: var(--green);
 }
+
+
+.skill-groups {
+  display: grid;
+  gap: 24px;
+  max-width: 920px;
+}
+
+.skill-group {
+  display: grid;
+  gap: 10px;
+}
+
+.skill-group h3 {
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+}
